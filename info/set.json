@@ -1,0 +1,13 @@
+{
+  "id": "220-light-transparent",
+  "title": "220x132 light transparent",
+  "size": "220x132",
+  "logoArea": "190x102",
+  "type": "light",
+  "background": "transparent",
+  "sample": "prosieben.png",
+  "files": 11646,
+  "updated": "2026-12-11T21:49:06Z",
+  "source": "picons/picons + PiconBrowser/extra-logos",
+  "status": "active"
+}
